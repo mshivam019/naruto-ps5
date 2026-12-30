@@ -10,12 +10,12 @@
       "NarutoAI2C_GetImageInfo"
     ],
     "abi": "a6ccbe49da810be7cbf69cd71ecaeaf07e5911fb5e181b2a33db993ef51dc9ab",
-    "app_release": "v0.1.0",
+    "app_release": "v0.1.1",
     "guest_sha256": {
       "default.xex": "f8fd8a979fb5451460f820303a6ca4c75e01fd943aed600983cb68fc491af7bd",
       "ai2c.dll": "ed760975544e9aff2f603c284f62011d712e1fa408d0edbf7528fa534e9a0d3d"
     },
-    "app_sha256": "420e7dbbe573f1ee8a452aae5d53363e80622cbbd530f6cc531f8fd58c5b57de"
+    "app_sha256": "9bc96b741c09539a938cb137907cf44032ddc207b68f7d2ed41bf9aa2e13e2bc"
   },
   "PPSA99690": {
     "name": "Forza Horizon",

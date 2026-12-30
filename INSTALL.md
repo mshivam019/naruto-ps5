@@ -1,8 +1,10 @@
 # Installing Naruto: Rise of a Ninja
 
-Use `PPSA99680.zip` and the newer `Naruto-PS5-v0.1.0-setup-v1.3.0.zip`
-from the private v0.1.0 release. The setup update changes desktop preparation only;
-the app and its module interface are unchanged. This repository remains private.
+Download `PPSA99680.zip` and `Naruto-PS5-v0.1.1-setup.zip` from the
+[v0.1.1 release](https://github.com/mshivam019/naruto-ps5/releases/tag/v0.1.1).
+
+**Updating from v0.1.0?** Close the game and install the new app ZIP over the old
+one. Keep your `game` and `user` folders: prepared game files and saves still work.
 
 You need your own **USA/Europe Xbox 360 disc (555307E5)**. The app ZIP contains no game.
 No M.2 drive, PS5 Upload, or wired network is required by these scripts.

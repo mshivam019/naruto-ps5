@@ -7,13 +7,23 @@ log_flush_interval = 1
 # Keep adjacent guest command buffers in one submission until required synchronization.
 vulkan_submit_on_primary_buffer_end = false
 
+# Draws after which part of a long frame is handed to a second core, which
+# prepares it for the GPU while the rest is still being drawn. 0 turns it off.
+vulkan_async_submission_draws = 1500
+
 # Keep CPU-uploaded GPU pages valid across frames; guest writes invalidate them
 # through write watches (16 KB host pages are watched when any guest page in
 # them is writable). Set true to re-upload every frame if graphics go stale.
 clear_memory_page_state = false
 
-
-
 # Present each frame for whole display refreshes (two at 30 FPS) from a pacing
 # thread, instead of whenever the frame is ready: removes uneven frame times.
 present_frame_pacing = true
+
+# Microseconds a thread tries for the emulator's shared kernel lock before it
+# sleeps. 0 sleeps at once, as in v0.1.0.
+naruto_region_spin_us = 100
+
+# Language of the console the game sees: 1 English, 3 German, 4 French,
+# 5 Spanish, 6 Italian. The game must have the language on its disc.
+user_language = 1

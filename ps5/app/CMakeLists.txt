@@ -22,6 +22,7 @@ execute_process(COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_LIST_DIR}/../to
     COMMAND_ERROR_IS_FATAL ANY)
 
 add_library(naruto_app STATIC main.cpp builtin-module.cpp input.cpp button_prompts.cpp save_picture.cpp
+    region_lock.cpp
     native/platform.c
     "${NARUTO_MODULE_DIR}/loader.cpp" "${NARUTO_MODULE_DIR}/game_module.cpp"
     "${NARUTO_MODULE_GENERATED}/module_exports.cpp"
